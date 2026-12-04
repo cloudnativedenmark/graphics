@@ -1,0 +1,263 @@
+/* Sponsorship prospectus: the layouts the remarks decks don't have.
+ *
+ * This deck is read as a PDF on a laptop, not from the back of a room, so
+ * its own layouts set type smaller than the stage scale in cnd-deck.css.
+ * Colours and families still come from brand/tokens.css only. */
+
+/* ── key numbers: six outline figures, three across ──────────────────── */
+
+.slide[data-layout="numbers"] .grid {
+  position: absolute;
+  left: var(--m);
+  right: var(--m);
+  top: 350px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 80px 90px;
+}
+.slide[data-layout="numbers"] .figure {
+  font-size: 190px;
+  -webkit-text-stroke-width: 4px;
+}
+.slide[data-layout="numbers"] .figure-caption {
+  font-size: 26px;
+  margin-top: 18px;
+  line-height: 1.25;
+}
+
+/* ── audience: role bars left, three facts right ─────────────────────── */
+
+.slide[data-layout="audience"] .cols {
+  position: absolute;
+  left: var(--m);
+  right: var(--m);
+  top: 330px;
+  display: grid;
+  grid-template-columns: 1020px 1fr;
+  gap: var(--gutter);
+  align-items: start;
+}
+.bars {
+  display: grid;
+  grid-template-columns: max-content 1fr max-content;
+  gap: 18px 28px;
+  align-items: center;
+  margin: 0;
+  font-size: 28px;
+}
+.bars dt {
+  color: var(--cnd-white);
+}
+.bars dd {
+  margin: 0;
+}
+/* The bar is a rounded pill, never a rule: no straight lines. */
+.bars .bar {
+  height: 30px;
+  border-radius: 15px;
+  background: color-mix(in srgb, var(--cnd-sand) 9%, transparent);
+  overflow: hidden;
+}
+.bars .bar i {
+  display: block;
+  height: 100%;
+  width: calc(var(--v) / 25 * 100%);
+  border-radius: 15px;
+  background: var(--cnd-rose);
+}
+.bars .bar.quiet i {
+  background: var(--cnd-slate);
+}
+.bars .pct {
+  font-family: var(--cnd-font-display);
+  font-weight: 700;
+  font-size: 32px;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+.facts {
+  display: grid;
+  gap: 44px;
+}
+.facts p {
+  margin: 0;
+  font-size: 28px;
+  line-height: 1.35;
+  color: var(--muted);
+}
+.facts b {
+  display: block;
+  font-family: var(--cnd-font-display);
+  font-weight: 700;
+  font-size: 76px;
+  line-height: 1;
+  color: var(--cnd-white);
+  margin-bottom: 10px;
+}
+.footnote {
+  position: absolute;
+  left: var(--m);
+  right: var(--m);
+  bottom: 60px;
+  margin: 0;
+  font-size: 22px;
+  color: var(--muted);
+}
+
+/* ── why sponsor: four reasons, two by two ───────────────────────────── */
+
+.slide[data-layout="split"] .cols[data-n="4"] {
+  top: 320px;
+  gap: 56px var(--gutter);
+}
+.cols[data-n="4"] .card {
+  gap: 14px;
+}
+.cols[data-n="4"] .card .card-heading {
+  font-size: 40px;
+}
+.cols[data-n="4"] .card .card-heading::before {
+  margin-bottom: 18px;
+}
+.cols[data-n="4"] .card .body {
+  font-size: 29px;
+}
+.cols[data-n="4"] .card:nth-child(4) {
+  --mark-color: var(--cnd-white);
+}
+
+/* ── tier: name, price and pitch left; what is included right ────────── */
+
+.slide[data-layout="tier"] .pad {
+  display: grid;
+  grid-template-columns: 900px 1fr;
+  gap: var(--gutter);
+  align-items: center;
+}
+.slide[data-layout="tier"] .display {
+  font-size: 132px;
+}
+.slide[data-layout="tier"] .price {
+  font-family: var(--cnd-font-display);
+  font-weight: 700;
+  font-size: 96px;
+  line-height: 1;
+  margin: 40px 0 0;
+  font-variant-numeric: tabular-nums;
+  color: var(--cnd-navy);
+  -webkit-text-stroke: 3px var(--cnd-rose);
+}
+.slide[data-layout="tier"] .terms {
+  font-family: var(--cnd-font-display);
+  font-weight: 500;
+  font-size: 24px;
+  letter-spacing: var(--cnd-track-eyebrow);
+  text-transform: uppercase;
+  color: var(--cnd-rose);
+  margin: 16px 0 0;
+}
+.slide[data-layout="tier"] .body {
+  font-size: 28px;
+  margin-top: 36px;
+}
+.slide[data-layout="tier"] .col-heading {
+  font-size: 40px;
+}
+.slide[data-layout="tier"] .marked {
+  font-size: 30px;
+  gap: 16px;
+  margin-top: 32px;
+}
+.slide[data-layout="tier"] .marked li {
+  grid-template-columns: 34px 1fr;
+  gap: 20px;
+}
+.slide[data-layout="tier"] .marked li::before {
+  width: 26px;
+  height: 25px;
+  margin-top: 8px;
+}
+/* Paid extras are listed under the package, marked in slate. */
+.slide[data-layout="tier"] .marked.extras {
+  margin-top: 16px;
+  color: var(--muted);
+}
+.slide[data-layout="tier"] .marked.extras li::before {
+  --mark-color: var(--cnd-slate);
+}
+.slide[data-layout="tier"] .sub {
+  font-family: var(--cnd-font-display);
+  font-weight: 500;
+  font-size: 22px;
+  letter-spacing: var(--cnd-track-eyebrow);
+  text-transform: uppercase;
+  color: var(--cnd-rose);
+  margin: 36px 0 0;
+}
+
+/* ── benefits: the four packages side by side ────────────────────────── */
+
+.slide[data-layout="table"] .wrap.benefits {
+  top: 290px;
+}
+table.cnd.compact {
+  border-spacing: 0 6px;
+  font-size: 24px;
+  table-layout: fixed;
+}
+table.cnd.compact thead th {
+  font-size: 24px;
+  padding: 0 24px 6px;
+  text-align: center;
+}
+table.cnd.compact thead th:first-child {
+  text-align: left;
+  width: 34%;
+}
+table.cnd.compact tbody td {
+  padding: 11px 24px;
+  text-align: center;
+}
+table.cnd.compact tbody td:first-child {
+  text-align: left;
+  color: var(--cnd-white);
+}
+/* Included is the brand hexagon; not included is left empty. */
+.yes {
+  display: inline-block;
+  width: 26px;
+  height: 25px;
+  vertical-align: middle;
+  background: var(--cnd-rose);
+  clip-path: url(#cnd-shape);
+}
+
+/* ── timeline: a key-value list sized to fit six rows ────────────────── */
+
+.slide[data-layout="split"] .kv.timeline {
+  font-size: 38px;
+  gap: 16px 54px;
+}
+.slide[data-layout="split"] .kv.timeline dt {
+  font-size: 26px;
+}
+
+/* ── draft tag ───────────────────────────────────────────────────────── */
+/* While <body data-draft> is set, every page says so in its top right
+ * corner, so a page lifted out of the PDF still reads as unfinished. */
+
+.deck[data-draft] .slide::after {
+  content: "Draft · Work in progress · Not final";
+  position: absolute;
+  top: 34px;
+  right: var(--m);
+  font-family: var(--cnd-font-display);
+  font-weight: 500;
+  font-size: 20px;
+  letter-spacing: var(--cnd-track-eyebrow);
+  text-transform: uppercase;
+  color: var(--cnd-navy);
+  background: var(--cnd-peach);
+  padding: 8px 18px;
+  border-radius: 20px;
+}
