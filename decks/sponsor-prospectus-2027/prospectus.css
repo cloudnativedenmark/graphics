@@ -260,3 +260,43 @@ table.cnd.compact tbody td:first-child {
   font-size: 30px;
   margin-top: 18px;
 }
+
+/* ── venue: description and facts left, what it offers right ─────────── */
+/* The split layout's two columns, at the prospectus's reading size. */
+
+.slide[data-layout="venue"] .cols {
+  position: absolute;
+  left: var(--m);
+  right: var(--m);
+  top: 330px;
+  display: grid;
+  grid-template-columns: var(--col) var(--col);
+  gap: var(--gutter);
+  align-items: start;
+}
+.slide[data-layout="venue"] .stack {
+  display: grid;
+  gap: 48px;
+}
+.slide[data-layout="venue"] .lead {
+  font-size: 44px;
+}
+.slide[data-layout="venue"] .kv {
+  font-size: 36px;
+  gap: 16px 48px;
+}
+.slide[data-layout="venue"] .kv dt {
+  font-size: 24px;
+}
+.slide[data-layout="venue"] .card .card-heading {
+  font-size: 44px;
+}
+.slide[data-layout="venue"] .marked {
+  font-size: 32px;
+  margin-top: 8px;
+}
+/* The card sits second in .cols, which would start its markers on peach;
+ * start them on rose, as every other list does. */
+.slide[data-layout="venue"] .card {
+  --mark-color: initial;
+}

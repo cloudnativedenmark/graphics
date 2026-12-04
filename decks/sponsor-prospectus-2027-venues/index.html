@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Venue candidates · Sponsorship Prospectus 2027</title>
+<link rel="stylesheet" href="../../brand/tokens.css">
+<link rel="stylesheet" href="../shared/cnd-deck.css">
+<link rel="stylesheet" href="../sponsor-prospectus-2027/prospectus.css">
+<!--
+  WORK IN PROGRESS. The venue page for the 2027 prospectus, drafted for
+  both candidates so they can be compared. Neither venue is booked. When
+  one is signed, move its <section> into
+  decks/sponsor-prospectus-2027/index.html after "The fifth edition",
+  and delete this deck.
+
+  Facts are from the venues' own websites, read 4 December 2026:
+    hangaren.dk/rental, hangaren.dk/info
+    bellaskyconference.dk/en, …/capacity-floor-plans,
+    …/location-transport, …/conference-centre-copenhagen
+
+  No photos yet: the venues' website photos are theirs, and this repo is
+  public. Ask the venue for press images with permission to use them, or
+  photograph the room on the site visit.
+
+  Export:
+    "Google Chrome" --headless --no-pdf-header-footer \
+      --print-to-pdf=cnd-2027-venue-candidates.pdf \
+      decks/sponsor-prospectus-2027-venues/index.html
+-->
+</head>
+<body class="deck" data-draft data-deck-title="Venue candidates 2027">
+
+<!-- Bella Sky Conference & Event, the conference part of AC Hotel Bella
+     Sky, with indoor connections to Bella Center.
+     Auditorium 15: 720 m², 582 theatre. Auditoriums 10–12: 395 m² and 310
+     theatre each, 1,185 m² and 930 theatre combined. 48 meeting rooms,
+     4 auditoriums. 811 hotel rooms. Metro Bella Center, about 9 minutes to
+     Kongens Nytorv; airport about 7 minutes by car.
+     TODO 2027: which rooms we would book. Auditorium 15 seats 582 in
+     theatre, which is tight for 550 once the stage and the camera riser are
+     in; auditoriums 10–12 combined seat 930. The site names no foyer or
+     exhibition area, so ask where the sponsor booths would go, and get a
+     floor plan for the booth layout page.
+     TODO 2027: B Corp, ISO 14001 and ISO 20121 are Bellagroup's, and Green
+     Key is the hotel's. Check they cover the conference centre before
+     claiming them. -->
+<section class="slide" data-layout="venue" data-field="quiet">
+  <div class="pad">
+    <p class="eyebrow">The venue</p>
+    <h2 class="heading">Bella Sky Conference</h2>
+  </div>
+  <div class="cols">
+    <div class="stack">
+      <p class="lead">A conference centre with four auditoriums and 48 meeting
+      rooms, connected indoors to Bella Center and AC Hotel Bella Sky.</p>
+      <dl class="kv">
+        <dt>Where</dt><dd>Ørestad, Copenhagen S</dd>
+        <dt>Metro</dt><dd>Bella Center, 9 min to the city</dd>
+        <dt>Airport</dt><dd>About 7 minutes by car</dd>
+        <dt>Hotel</dt><dd>811 rooms on site</dd>
+      </dl>
+    </div>
+    <div class="card">
+      <h3 class="card-heading">Built for this</h3>
+      <ul class="marked">
+        <li>Plenary, break-outs and workshops under one roof</li>
+        <li>Largest auditorium 720 m², 582 seated</li>
+        <li>Speakers and international guests can stay on site</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Hangaren, Refshalevej 185, 1432 København K, on Refshaleøen: "an old
+     hangar construction turned into an event space", run by Nus Nus as a
+     nightclub at weekends. One open space, "300 sqm - 10m wide and 30m long,
+     5m to ridge", "up to 500 people, depending on use and interior". Bar
+     25 m², covered backyard 75 m², backstage possible on the first floor.
+     Bus 2A to Refshaleøen; Christianshavn metro is a 25 minute walk.
+     TODO 2027: as published, Hangaren does not fit the format. 500 is
+     below 2026's 525 checked in, and there is one room: no breakout, no
+     workshop room, no separate space for the booths. Ask rent@nusnus.dk
+     whether 550 seated is possible, and whether neighbouring halls on
+     Refshaleøen could take the breakout, workshops and sponsors. Until then
+     this page shows the venue as it is, so nobody overpromises. -->
+<section class="slide" data-layout="venue" data-field="quiet">
+  <div class="pad">
+    <p class="eyebrow">The venue</p>
+    <h2 class="heading">Hangaren</h2>
+  </div>
+  <div class="cols">
+    <div class="stack">
+      <p class="lead">A former aircraft hangar turned event space on
+      Refshaleøen, with a small forest as its nearest neighbour.</p>
+      <dl class="kv">
+        <dt>Where</dt><dd>Refshaleøen, Copenhagen K</dd>
+        <dt>Getting there</dt><dd>Bus 2A to Refshaleøen</dd>
+        <dt>The hall</dt><dd>300 m², 30 × 10 m</dd>
+        <dt>Capacity</dt><dd>Up to 500</dd>
+      </dl>
+    </div>
+    <div class="card">
+      <h3 class="card-heading">Something different</h3>
+      <ul class="marked">
+        <li>An industrial hall, not a hotel ballroom</li>
+        <li>Its own stage lighting and line array sound</li>
+        <li>Covered backyard and bar for the breaks</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<script src="../../stage/show.data.js"></script>
+<script src="../shared/deck.js"></script>
+</body>
+</html>
