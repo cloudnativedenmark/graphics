@@ -137,7 +137,8 @@
 .slide[data-layout="tier"] .display {
   font-size: 132px;
 }
-.slide[data-layout="tier"] .price {
+.slide[data-layout="tier"] .price,
+.addons .price {
   font-family: var(--cnd-font-display);
   font-weight: 700;
   font-size: 96px;
@@ -147,7 +148,8 @@
   color: var(--cnd-navy);
   -webkit-text-stroke: 3px var(--cnd-rose);
 }
-.slide[data-layout="tier"] .terms {
+.slide[data-layout="tier"] .terms,
+.addons .terms {
   font-family: var(--cnd-font-display);
   font-weight: 500;
   font-size: 24px;
@@ -176,23 +178,6 @@
   width: 26px;
   height: 25px;
   margin-top: 8px;
-}
-/* Paid extras are listed under the package, marked in slate. */
-.slide[data-layout="tier"] .marked.extras {
-  margin-top: 16px;
-  color: var(--muted);
-}
-.slide[data-layout="tier"] .marked.extras li::before {
-  --mark-color: var(--cnd-slate);
-}
-.slide[data-layout="tier"] .sub {
-  font-family: var(--cnd-font-display);
-  font-weight: 500;
-  font-size: 22px;
-  letter-spacing: var(--cnd-track-eyebrow);
-  text-transform: uppercase;
-  color: var(--cnd-rose);
-  margin: 36px 0 0;
 }
 
 /* ── benefits: the four packages side by side ────────────────────────── */
@@ -260,4 +245,18 @@ table.cnd.compact tbody td:first-child {
   background: var(--cnd-peach);
   padding: 8px 18px;
   border-radius: 20px;
+}
+
+/* ── add-ons: two cards, each with a price ───────────────────────────── */
+
+.addons .price {
+  font-size: 84px;
+  margin-top: 8px;
+}
+.addons .terms {
+  margin-top: 4px;
+}
+.addons .body {
+  font-size: 30px;
+  margin-top: 18px;
 }
